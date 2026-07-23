@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MobileNav } from "./MobileNav";
 
 export const photos = {
   hero: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=88",
@@ -26,15 +27,7 @@ export function Header() {
         <Link href="/prices">Prices</Link>
         <Link className="nav-cta" href="/contact">Contact me</Link>
       </nav>
-      <details className="mobile-nav">
-        <summary aria-label="Open navigation"><span></span><span></span></summary>
-        <nav aria-label="Mobile navigation">
-          <Link href="/">Home</Link>
-          <Link href="/portfolio">Portfolio</Link>
-          <Link href="/prices">Prices</Link>
-          <Link href="/contact">Contact me</Link>
-        </nav>
-      </details>
+      <MobileNav />
     </header>
   );
 }
@@ -68,4 +61,3 @@ export function PageIntro({ eyebrow, title, copy }: { eyebrow: string; title: st
     </section>
   );
 }
-
