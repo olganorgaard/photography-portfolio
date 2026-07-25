@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRef } from "react";
 
 export function MobileNav() {
-  const menuRef = useRef<HTMLDetailsElement>(null);
+  const menuRef = useRef(null);
   const closeMenu = () => menuRef.current?.removeAttribute("open");
 
   return (

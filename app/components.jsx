@@ -52,7 +52,7 @@ export function Footer() {
   );
 }
 
-export function PageIntro({ eyebrow, title, copy }: { eyebrow: string; title: string; copy: string }) {
+export function PageIntro({ eyebrow, title, copy }) {
   return (
     <section className="page-intro">
       <p className="eyebrow">{eyebrow}</p>
