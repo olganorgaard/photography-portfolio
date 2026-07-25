@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { MobileNav } from "./MobileNav";
+import { useState } from "react";
+import { Link } from "react-router-dom";
 
 export const photos = {
   hero: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=88",
@@ -15,19 +15,41 @@ export const photos = {
 };
 
 export function Header() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <header className="site-header">
-      <Link className="brand" href="/">
+      <Link className="brand" to="/" onClick={closeMenu}>
         <span className="brand-name">Olga Kozlova</span>
         <span className="brand-role">photography</span>
       </Link>
       <nav className="desktop-nav" aria-label="Main navigation">
-        <Link href="/">Home</Link>
-        <Link href="/portfolio">Portfolio</Link>
-        <Link href="/prices">Prices</Link>
-        <Link className="nav-cta" href="/contact">Contact me</Link>
+        <Link to="/">Home</Link>
+        <Link to="/portfolio">Portfolio</Link>
+        <Link to="/prices">Prices</Link>
+        <Link className="nav-cta" to="/contact">Contact me</Link>
       </nav>
-      <MobileNav />
+      <div className={`mobile-nav ${menuOpen ? "open" : ""}`}>
+        <button
+          className="mobile-nav-toggle"
+          type="button"
+          aria-label={menuOpen ? "Close navigation" : "Open navigation"}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          <span />
+          <span />
+        </button>
+        {menuOpen && (
+          <nav aria-label="Mobile navigation">
+            <Link to="/" onClick={closeMenu}>Home</Link>
+            <Link to="/portfolio" onClick={closeMenu}>Portfolio</Link>
+            <Link to="/prices" onClick={closeMenu}>Prices</Link>
+            <Link to="/contact" onClick={closeMenu}>Contact me</Link>
+          </nav>
+        )}
+      </div>
     </header>
   );
 }
@@ -37,11 +59,11 @@ export function Footer() {
     <footer className="site-footer">
       <div>
         <span className="footer-script">Let&apos;s make something beautiful.</span>
-        <Link className="footer-email" href="/contact">hello@olgakozlova.photo</Link>
+        <Link className="footer-email" to="/contact">hello@olgakozlova.photo</Link>
       </div>
       <div className="footer-links">
-        <Link href="/portfolio">Portfolio</Link>
-        <Link href="/prices">Prices</Link>
+        <Link to="/portfolio">Portfolio</Link>
+        <Link to="/prices">Prices</Link>
         <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
       </div>
       <p className="photo-credit">

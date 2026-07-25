@@ -1,7 +1,7 @@
 # Olga Kozlova Photography
 
-A responsive four-page photography portfolio built with React and plain
-JavaScript.
+A responsive four-page photography portfolio built with standard React, Vite,
+and plain JavaScript.
 
 ## Pages
 
@@ -15,11 +15,12 @@ JavaScript.
 - React
 - JavaScript and JSX
 - CSS
-- Next-compatible routing through Vinext
-- Vite and Cloudflare tooling for building and hosting
+- React Router for client-side pages
+- Vite for local development and production builds
+- Netlify configuration for SPA deployment
 
-The project does not use TypeScript, Tailwind, a component library, a database,
-or a custom backend.
+The project does not use Next.js, Vinext, TypeScript, Tailwind, Cloudflare,
+server-side rendering, a database, or a custom backend.
 
 ## Local development
 

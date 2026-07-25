@@ -1,6 +1,6 @@
-import { Footer, Header, photos } from "../components";
+import { Footer, Header, photos } from "./SiteLayout";
 
-export default function Contact() {
+export function ContactPage() {
   return (
     <>
       <Header />
@@ -23,7 +23,7 @@ export default function Contact() {
               </select>
             </label>
             <label>Preferred date<input type="date" name="date" /></label>
-            <label className="full">Tell me about your story<textarea name="message" rows={5} placeholder="The people, the place, and what matters most…" required></textarea></label>
+            <label className="full">Tell me about your story<textarea name="message" rows={5} placeholder="The people, the place, and what matters most…" required /></label>
             <button className="button button-dark full" type="submit">Send your inquiry</button>
           </form>
           <div className="contact-details"><span>Prefer email?</span><a href="mailto:hello@olgakozlova.photo">hello@olgakozlova.photo</a></div>

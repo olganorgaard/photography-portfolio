@@ -1,7 +1,6 @@
-"use client";
-
 import { useState } from "react";
-import { Footer, Header, PageIntro, photos } from "../components";
+import { Link } from "react-router-dom";
+import { Footer, Header, PageIntro, photos } from "./SiteLayout";
 
 const gallery = [
   [photos.wedding, "Wedding portrait in soft natural light", "Weddings", "weddings"],
@@ -23,7 +22,7 @@ const filters = [
   ["portraits", "Portraits"],
 ];
 
-export default function Portfolio() {
+export function PortfolioPage() {
   const [activeFilter, setActiveFilter] = useState("all");
   const visiblePhotos = activeFilter === "all"
     ? gallery
@@ -53,7 +52,7 @@ export default function Portfolio() {
         </div>
         <section className="masonry-gallery" aria-live="polite">
           {visiblePhotos.map(([src, alt, category], index) => (
-            <figure className={index === 0 || index === 5 ? "wide" : ""} key={`${category}-${index}`}>
+            <figure className={index === 0 || index === 5 ? "wide" : ""} key={`${src}-${category}`}>
               <img src={src} alt={alt} />
               <figcaption><span>{String(index + 1).padStart(2, "0")}</span>{category}</figcaption>
             </figure>
@@ -62,7 +61,7 @@ export default function Portfolio() {
         <section className="simple-cta">
           <p className="eyebrow">See yourself here?</p>
           <h2>Let&apos;s make photographs<br />that feel like <em>you.</em></h2>
-          <a className="button button-dark" href="/contact">Start a conversation</a>
+          <Link className="button button-dark" to="/contact">Start a conversation</Link>
         </section>
       </main>
       <Footer />

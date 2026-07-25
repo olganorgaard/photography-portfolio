@@ -145,9 +145,8 @@ em { color: var(--clay); font-weight: 400; }
   .site-header { height: 74px; }
   .desktop-nav { display: none; }
   .mobile-nav { display: block; }
-  .mobile-nav summary { display: grid; gap: 6px; width: 40px; padding: 10px; cursor: pointer; list-style: none; }
-  .mobile-nav summary::-webkit-details-marker { display: none; }
-  .mobile-nav summary span { width: 22px; height: 1px; background: var(--espresso); }
+  .mobile-nav-toggle { display: grid; gap: 6px; width: 40px; padding: 10px; background: transparent; border: 0; cursor: pointer; }
+  .mobile-nav-toggle span { width: 22px; height: 1px; background: var(--espresso); }
   .mobile-nav nav { position: absolute; top: 74px; left: 0; right: 0; display: grid; padding: 20px 24px 30px; background: var(--paper); border-bottom: 1px solid var(--line); }
   .mobile-nav nav a { padding: 13px 0; text-decoration: none; font-family: Georgia, serif; font-size: 25px; }
   .home-hero { min-height: calc(100svh - 74px); }

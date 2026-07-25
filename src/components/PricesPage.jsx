@@ -1,4 +1,5 @@
-import { Footer, Header, PageIntro } from "../components";
+import { Link } from "react-router-dom";
+import { Footer, Header, PageIntro } from "./SiteLayout";
 
 const packages = [
   { number: "01", name: "Portraits", price: "from $350", time: "Up to 60 minutes", items: ["Planning guide", "One location", "40+ edited photographs", "Private online gallery"] },
@@ -6,7 +7,7 @@ const packages = [
   { number: "03", name: "Weddings", price: "from $2,800", time: "6–10 hours", items: ["Timeline consultation", "Engagement session", "High-resolution gallery", "Preview within 72 hours"] },
 ];
 
-export default function Prices() {
+export function PricesPage() {
   return (
     <>
       <Header />
@@ -22,7 +23,7 @@ export default function Prices() {
               <span className="price-number">{item.number}</span>
               <div><p className="eyebrow">{item.time}</p><h2>{item.name}</h2><p className="price">{item.price}</p></div>
               <ul>{item.items.map((detail) => <li key={detail}>{detail}</li>)}</ul>
-              <a className={`button ${index === 1 ? "button-light" : "button-dark"}`} href="/contact">Inquire about {item.name.toLowerCase()}</a>
+              <Link className={`button ${index === 1 ? "button-light" : "button-dark"}`} to="/contact">Inquire about {item.name.toLowerCase()}</Link>
             </article>
           ))}
         </section>
