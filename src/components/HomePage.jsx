@@ -7,7 +7,12 @@ export function HomePage() {
       <Header />
       <main>
         <section className="home-hero">
-          <img src={photos.hero} alt="Newly married couple walking together outdoors" />
+          <img
+            src={photos.hero}
+            alt="Newlywed couple walking together through a sunlit field"
+            fetchPriority="high"
+            decoding="async"
+          />
           <div className="hero-shade" />
           <div className="hero-copy">
             <p className="eyebrow light">Vancouver · Fraser Valley · Wherever your story leads</p>
@@ -20,7 +25,12 @@ export function HomePage() {
 
         <section className="story-section" id="story">
           <div className="story-image-wrap">
-            <img src={photos.story} alt="Couple sharing a quiet moment outdoors" />
+            <img
+              src={photos.story}
+              alt="Couple embracing outdoors in soft evening light"
+              loading="lazy"
+              decoding="async"
+            />
             <span className="image-note">Unscripted. Connected. Yours.</span>
           </div>
           <div className="story-copy">
@@ -39,15 +49,30 @@ export function HomePage() {
           </div>
           <div className="category-grid">
             <Link className="category-card tall" to="/portfolio#weddings">
-              <img src={photos.wedding} alt="Bride and groom embracing" />
+              <img
+                src={photos.wedding}
+                alt="Newlyweds embracing during an outdoor wedding"
+                loading="lazy"
+                decoding="async"
+              />
               <div><span>01</span><h3>Weddings</h3><p>The full story, from quiet beginnings to the wild dance floor.</p></div>
             </Link>
             <Link className="category-card" to="/portfolio#couples">
-              <img src={photos.couple} alt="Couple walking by the water" />
+              <img
+                src={photos.couple}
+                alt="Couple walking hand in hand beside the water"
+                loading="lazy"
+                decoding="async"
+              />
               <div><span>02</span><h3>Couples</h3><p>Connection, adventure, and the way you are together.</p></div>
             </Link>
             <Link className="category-card" to="/portfolio#families">
-              <img src={photos.family} alt="Parent holding a baby" />
+              <img
+                src={photos.family}
+                alt="Parent cradling a baby during a family session"
+                loading="lazy"
+                decoding="async"
+              />
               <div><span>03</span><h3>Families</h3><p>The beautiful season you are in, exactly as it is.</p></div>
             </Link>
           </div>
@@ -60,7 +85,12 @@ export function HomePage() {
         </section>
 
         <section className="cta-strip">
-          <img src={photos.detail} alt="Wedding rings and flowers" />
+          <img
+            src={photos.detail}
+            alt="Wedding rings arranged beside pale flowers"
+            loading="lazy"
+            decoding="async"
+          />
           <div>
             <p className="eyebrow light">Your story deserves to be remembered</p>
             <h2>Ready when<br /><em>you are.</em></h2>

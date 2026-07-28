@@ -4,10 +4,12 @@ import { ContactPage } from "./components/ContactPage";
 import { HomePage } from "./components/HomePage";
 import { PortfolioPage } from "./components/PortfolioPage";
 import { PricesPage } from "./components/PricesPage";
+import { SeoMetadata } from "./components/SeoMetadata";
 
 export default function App() {
   return (
     <>
+      <SeoMetadata />
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />

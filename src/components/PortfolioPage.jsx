@@ -3,15 +3,15 @@ import { Link } from "react-router-dom";
 import { Footer, Header, PageIntro, photos } from "./SiteLayout";
 
 const gallery = [
-  [photos.wedding, "Wedding portrait in soft natural light", "Weddings", "weddings"],
-  [photos.couple, "Couple walking together on the coast", "Love stories", "couples"],
-  [photos.family, "Tender family moment with a baby", "Families", "families"],
-  [photos.portrait, "Natural-light editorial portrait", "Portraits", "portraits"],
-  [photos.detail, "Wedding details and flowers", "Weddings", "weddings"],
-  [photos.beach, "Couple celebrating outdoors", "Love stories", "couples"],
-  [photos.ceremony, "Wedding party celebrating together", "Weddings", "weddings"],
-  [photos.maternity, "Quiet natural-light portrait", "Portraits", "portraits"],
-  [photos.story, "Couple embracing in the evening light", "Love stories", "couples"],
+  [photos.wedding, "Newlyweds embracing during an outdoor wedding", "Weddings", "weddings"],
+  [photos.couple, "Couple walking hand in hand along the coast", "Love stories", "couples"],
+  [photos.family, "Parent cradling a baby during a family session", "Families", "families"],
+  [photos.portrait, "Woman posing for a natural-light editorial portrait", "Portraits", "portraits"],
+  [photos.detail, "Wedding rings arranged beside pale flowers", "Weddings", "weddings"],
+  [photos.beach, "Couple laughing together during an outdoor engagement session", "Love stories", "couples"],
+  [photos.ceremony, "Wedding party celebrating together after the ceremony", "Weddings", "weddings"],
+  [photos.maternity, "Woman posing for a quiet portrait in soft natural light", "Portraits", "portraits"],
+  [photos.story, "Couple embracing outdoors in soft evening light", "Love stories", "couples"],
 ];
 
 const filters = [
@@ -53,7 +53,7 @@ export function PortfolioPage() {
         <section className="masonry-gallery" aria-live="polite">
           {visiblePhotos.map(([src, alt, category], index) => (
             <figure className={index === 0 || index === 5 ? "wide" : ""} key={`${src}-${category}`}>
-              <img src={src} alt={alt} />
+              <img src={src} alt={alt} loading="lazy" decoding="async" />
               <figcaption><span>{String(index + 1).padStart(2, "0")}</span>{category}</figcaption>
             </figure>
           ))}

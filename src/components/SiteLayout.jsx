@@ -61,11 +61,11 @@ export function Footer() {
         <span className="footer-script">Let&apos;s make something beautiful.</span>
         <Link className="footer-email" to="/contact">hello@olgakozlova.photo</Link>
       </div>
-      <div className="footer-links">
+      <nav className="footer-links" aria-label="Footer navigation">
         <Link to="/portfolio">Portfolio</Link>
         <Link to="/prices">Prices</Link>
         <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
-      </div>
+      </nav>
       <p className="photo-credit">
         Demo photography from <a href="https://unsplash.com/license" target="_blank" rel="noreferrer">Unsplash</a>.
       </p>

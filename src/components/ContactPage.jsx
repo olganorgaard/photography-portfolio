@@ -6,7 +6,12 @@ export function ContactPage() {
       <Header />
       <main className="contact-page">
         <section className="contact-image">
-          <img src={photos.beach} alt="Couple sharing a joyful moment outdoors" />
+          <img
+            src={photos.beach}
+            alt="Couple laughing together during an outdoor engagement session"
+            fetchPriority="high"
+            decoding="async"
+          />
           <span>Vancouver · British Columbia</span>
         </section>
         <section className="contact-content">
